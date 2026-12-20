@@ -1,0 +1,10 @@
+{
+  "slug": "apis-and-integration",
+  "lessons": 31,
+  "modules": 10,
+  "nodeTests": 8,
+  "executionChecks": 132,
+  "sourceHash": "da7fb62980c1699b3c2f8ec1585d2c8487bb984a41c378cc6c364f517efd2aa8",
+  "status": "passed",
+  "runtime": "Pyodide 0.27.7"
+}
